@@ -21,15 +21,15 @@ HTML | JavaScript | CSS
 
 ## 4. Project Structure
 <CodeBlock language="markdown" editable> 
-# ```text
-# Pomodoki/
-# ├── audio/
-# ├── images/
-# ├── index.html
-# ├── style.css
-# ├── script.js
-# └── README.md
-# ```
+```text
+ Pomodoki/
+ ├── audio/
+ ├── images/
+ ├── index.html
+ ├── style.css
+ ├── script.js
+ └── README.md
+ ```
 </CodeBlock>
 
 ## 5. How to use: 
